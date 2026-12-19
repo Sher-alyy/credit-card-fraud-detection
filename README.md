@@ -30,9 +30,9 @@ streamlit run app.py
 
 **Live Demo:** https://credit-card-fraud-detection-sgdvgbp7jsthyeakas2wrp.streamlit.app/
 
-![App Home](app_home.png)
+![App Home](home.png)
 
-![App Results](app_results.png)
+![App Results](App%20result.png)
 
 ## System Workflow
 Dataset → Scaling (Amount, Time) → Train/Test split (80/20, stratified) → SMOTE on training data → Train models → Evaluate on untouched test set → Save best model → Streamlit app
