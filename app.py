@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import numpy as np
 import joblib
 
 st.set_page_config(page_title="Credit Card Fraud Detection", layout="wide")
@@ -23,7 +24,7 @@ if uploaded is not None:
 
     probs = model.predict_proba(features)[:, 1]
     data["Fraud Probability"] = probs
-    data["Prediction"] = (probs >= 0.5).map({True: "Fraud", False: "Normal"})
+    data["Prediction"] = np.where(probs >= 0.5, "Fraud", "Normal")
 
     col1, col2, col3 = st.columns(3)
     col1.metric("Total Transactions", len(data))
