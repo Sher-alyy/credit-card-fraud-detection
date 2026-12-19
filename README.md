@@ -27,7 +27,7 @@ streamlit run app.py
 1. Run the app with `streamlit run app.py`.
 2. Upload `sample_transactions.csv` (or any CSV in the same format).
 3. The app shows total transactions, number flagged as fraud, the fraud rate and a table of flagged transactions.
-4. **Live Demo:** https://your-app-name.streamlit.app
+**Live Demo:** https://your-app-name.streamlit.app
 
 ![App Home](app_home.png)
 ![App Results](app_results.png)
